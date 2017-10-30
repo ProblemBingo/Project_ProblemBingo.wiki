@@ -20,7 +20,7 @@
 > ## When choose a number
 <br>
 
-![image](https://user-images.githubusercontent.com/32676310/32158758-ae7bb7c6-bd8d-11e7-8429-687e0257a65c.png)
+![image](https://user-images.githubusercontent.com/32705138/32160305-8edc23b8-bd94-11e7-8e96-c98b9b3cfd10.JPG)
 
     * Solve a problem according to category you chose
 
@@ -41,4 +41,9 @@
     There is three items functions
     * Freeze the opponent's bottom line
     * Erase the cell you want to erase
-    * Randomly revive the cell that the opponent cleared
+    * Randomly revive the cell that the opponent cleared <br>
+
+![image](https://user-images.githubusercontent.com/32676310/32160263-53e88256-bd94-11e7-93a7-32c3231abd19.png)
+
+    There is a mission function
+    * To win game, you have to erase the cell to match the mission
