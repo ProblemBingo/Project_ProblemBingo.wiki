@@ -4,14 +4,14 @@
 ***
 # **1. Main goal**
 
-Make a functional game
+_Make a functional game_
 
-: component of game for fun + component of education for learning
+_: component of game for fun + component of education for learning_
 
--Functional game? <br>
- Functional games that incorporate various functions 
- such as education, medical treatment, and training 
- into the main entertainment elements of the game
+_-Functional game? <br>_
+ _Functional games that incorporate various functions _
+ _such as education, medical treatment, and training _
+ _into the main entertainment elements of the game_
 
 ***
 # **2. Key features**
