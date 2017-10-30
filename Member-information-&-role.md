@@ -1,6 +1,7 @@
 <br>
 
-**MEMBER INFORMATION**
+ MEMBER INFORMATION
+<br>
 
 * member 1 <br>
   `name` : Lee Ye Ji <br>
