@@ -29,7 +29,6 @@ _-Functional game?<br>_
 > _2) Chat service - Socket programming for multithread<br>_
 > _3) Database - Use JDBC<br>_
 > _4) BGM - JAVAX sound<br>_
-
 ***
 # **4. Contents Link**
 ***
