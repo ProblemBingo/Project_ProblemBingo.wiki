@@ -5,7 +5,6 @@
     * You are ready to start the game.
     * Click the Start button.
 
-<br>
 > ## When game is started
 <br>
 
