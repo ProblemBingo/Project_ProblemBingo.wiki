@@ -6,7 +6,7 @@
 
 **_<u>Make a functional game</u>_**
 
-> _: component of game for **fun** + component of education for **learning**_
+> _: component of game for fun + component of education for learning_
 
 > _-Functional game?<br>_
 >  _Functional games that incorporate various functions<br>_ 
@@ -16,7 +16,7 @@
 ***
 **
 # 2. Key features**
-    1) Select category that you want to solve.
+    1) <b>Select category</b> that you want to solve.
     - Kind of Category : social, entertainment, English word, history, multiplication table
 
     2) Solving problem by competition.
