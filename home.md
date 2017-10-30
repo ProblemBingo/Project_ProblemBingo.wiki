@@ -15,11 +15,13 @@ _-Functional game?<br>_
 
 ***
 # **2. Key features**
-
-_1) Select category that you want to solve.<br>_
-_2) Solving problem by competition.<br>_
-_3) Remove a bingo block by solving problem.<br>_
-_4) Have many Item function and Mission.<br>_
+> _1) Select category that you want to solve.<br>_
+>     Kind of Category : social, entertainment, English word, history, multiplication table ..etc<br> 
+> _2) Solving problem by competition.<br>_
+>     1 vs 1 matching.<br>
+> _3) Remove a bingo block by solving problem.<br>_
+>     information about this is in the content page.<br>
+> _4) Have many Item function and Mission.<br>_
 
 ***
 # **3. Technology**
