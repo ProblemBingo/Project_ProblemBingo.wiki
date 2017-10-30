@@ -36,11 +36,11 @@
 ***
 # **4. Contents**
     
-    Link : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Contents
+> Link : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Contents
 
 ***
 # **5. Member information & role**
-Link : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Member-information-&-role
+> Link : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Member-information-&-role
 
 ***
 # **6. OTHERS**
