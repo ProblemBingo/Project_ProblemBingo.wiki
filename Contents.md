@@ -5,8 +5,9 @@
     * You are ready to start the game.
     * Click the Start button.
 
-
+<br>
 > ## When game is started
+<br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32158441-fdc3a0b6-bd8b-11e7-9dd9-144be82e4f23.png)<br>
 
