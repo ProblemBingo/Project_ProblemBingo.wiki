@@ -6,10 +6,10 @@
 ***
 # **2. Key features**
 
-_### 1) Select category that you want to solve._
-_### 2) Solving problem by competition._
-_### 3) Remove a bingo block by solving problem._
-_### 4) Have many Item function and Mission._
+_ 1) Select category that you want to solve._ _
+ _2) Solving problem by competition.__
+ _3) Remove a bingo block by solving problem.__
+ _4) Have many Item function and Mission.__
 
 ***
 # **3. Technology**
