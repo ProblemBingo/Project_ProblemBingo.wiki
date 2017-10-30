@@ -15,20 +15,22 @@ _-Functional game?<br>_
 
 ***
 # **2. Key features**
-> _1) Select category that you want to solve.<br>_
->  ---> Kind of Category : social, entertainment, English word, history, multiplication table ..etc<br><br>
-> _2) Solving problem by competition.<br>_
->  ---> 1 vs 1 matching.<br><br>
-> _3) Remove a bingo block by solving problem.<br>_
->  ---> information about this is in the content page.<br><br>
-> _4) Have many Item function and Mission.<br>_
+_1) Select category that you want to solve.<br>_
+---> Kind of Category : social, entertainment, English word, history, multiplication table ..etc<br><br>
+_2) Solving problem by competition.<br>_
+---> 1 vs 1 matching.<br><br>
+_3) Remove a bingo block by solving problem.<br>_
+---> information about this is in the content page.<br><br>
+_4) Have many Item function and Mission.<br>_
 
 ***
+
 # **3. Technology**
-> _1) G.U.I - JAVA swing<br>_
-> _2) Chat service - Socket programming for multithread<br>_
-> _3) Database - Use JDBC<br>_
-> _4) BGM - JAVAX sound<br>_
+_1) G.U.I - JAVA swing<br>_
+_2) Chat service - Socket programming for multithread<br>_
+_3) Database - Use JDBC<br>_
+_4) BGM - JAVAX sound<br>_
+
 ***
 # **4. Contents Link**
 ***
