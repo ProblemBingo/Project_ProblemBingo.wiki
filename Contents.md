@@ -4,29 +4,33 @@
     * Click the Login button and enter your name.
     * You are ready to start the game.
     * Click the Start button.
+![2](https://user-images.githubusercontent.com/32683894/32159829-6020caf8-bd92-11e7-851e-240f1b71dbce.png) <br>
 
-> ## When game is started
+    * After the start button, you can select the mode.
+    * Then, select the category.
+
+## When game is started
 <br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32158441-fdc3a0b6-bd8b-11e7-9dd9-144be82e4f23.png)<br>
 
-    * first do rock-paper-scissors to decide first
-    * choose a number you want
+    * First, do rock-paper-scissors to decide order.
+    * Choose a number you want
 
 > ## When choose a number
 <br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32158758-ae7bb7c6-bd8d-11e7-8429-687e0257a65c.png)
 
-    * solve a problem according to category you chose
+    * Solve a problem according to category you chose
 
 > ## When after you solve a problem
 <br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32159212-de83242a-bd8f-11e7-815e-0809f9dc6754.png)
 
-    * if you get the right answer you can delete the number
-    * if you wrong answer, your turn goes to opponent then 
+    * If you get the right answer you can delete the number
+    * If you wrong answer, your turn goes to opponent then 
       opponent have a chance to solve that problem.
 
 ***
