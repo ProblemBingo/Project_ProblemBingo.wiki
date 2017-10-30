@@ -39,7 +39,7 @@
 ***
 # **4. Contents**
     
-> Contents : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Contents
+> Contents : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Contents <br>
 > Rule : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Game-Rule
 
 ***
