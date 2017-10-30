@@ -39,7 +39,8 @@
 ***
 # **4. Contents**
     
-> Link : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Contents
+> Contents : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Contents
+> Rule : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Game-Rule
 
 ***
 # **5. Member information & role**
