@@ -37,7 +37,8 @@
 # **4. Contents Link**
 ***
 # **5. Member information & role Link**
-    https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Member-information-&-role
+https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Member-information-&-role
 ***
 # **6. OTHERS**
+* Timeline : https://github.com/ProblemBingo/Project_ProblemBingo.wiki.git
 * PPT : [Proposal presentation.pptx](https://github.com/ProblemBingo/Project_ProblemBingo/files/1426247/proposal_6.pptx)
