@@ -5,6 +5,10 @@
 # **1. Main goal**
 ***
 # **2. Key features**
+### 1) Select category that you want to solve.
+### 2) Solving problem by competition.
+### 3) Remove a bingo block by solving problem.
+### 4) Have many Item function and Mission.
 ***
 # **3. Technology**
 ***
