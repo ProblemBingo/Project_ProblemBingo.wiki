@@ -9,7 +9,7 @@
     * After the start button, you can select the mode.
     * Then, select the category.
 
-## When game is started
+> ## When game is started
 <br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32158441-fdc3a0b6-bd8b-11e7-9dd9-144be82e4f23.png)<br>
@@ -34,7 +34,7 @@
       opponent have a chance to solve that problem.
 
 ***
- # Special Funtion <br>
+> ## Special Funtion <br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32159576-7090ad78-bd91-11e7-9120-3f4ed71d3b96.png)
 
