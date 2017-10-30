@@ -8,7 +8,7 @@
 
 > _: component of game for **fun** + component of education for **learning**_
 
-> _-Functional game?<br>_
+> _-**Functional game ?**<br>_
 >  _Functional games that incorporate various functions<br>_ 
 >  _such as education, medical treatment, and training<br>_
 >  _into the main entertainment elements of the game<br>_
