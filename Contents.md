@@ -8,7 +8,7 @@
 
     * After the start button, you can select the mode.
     * Then, select the category.
-
+***
 > ## When game is started
 <br>
 
