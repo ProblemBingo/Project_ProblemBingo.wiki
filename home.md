@@ -23,6 +23,11 @@ _4) Have many Item function and Mission.<br>_
 
 ***
 # **3. Technology**
+> _1) G.U.I - JAVA swing<br>_
+> _2) Chat service - socket programming for multithread<br>_
+> _3) Database - USe JDBC<br>_
+> _4) BGM - JAVAX sound<br>_
+
 ***
 # **4. Contents Link**
 ***
