@@ -5,39 +5,36 @@
     * You are ready to start the game.
     * Click the Start button.
 
-
+> ## When game is started
 <br>
 
-![image](https://user-images.githubusercontent.com/32676310/32158441-fdc3a0b6-bd8b-11e7-9dd9-144be82e4f23.png)
+![image](https://user-images.githubusercontent.com/32676310/32158441-fdc3a0b6-bd8b-11e7-9dd9-144be82e4f23.png)<br>
 
-* When game is started <br>
+    * first do rock-paper-scissors to decide first
+    * choose a number you want
 
-  - first do rock-paper-scissors to decide first <br>
-  - choose a number you want <br><br>
+> ## When choose a number
+<br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32158758-ae7bb7c6-bd8d-11e7-8429-687e0257a65c.png)
 
-* When choose a number <br>
+    * solve a problem according to category you chose
 
-  - solve a problem according to category you chose <br><br>
+> ## When after you solve a problem
+<br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32159212-de83242a-bd8f-11e7-815e-0809f9dc6754.png)
 
-* When after you solve a problem
-
-  - if you get the right answer you can delete the number
-  - if you wrong answer, your turn goes to opponent then 
-    opponent have a chance to solve that problem <br><br>
-
+    * if you get the right answer you can delete the number
+    * if you wrong answer, your turn goes to opponent then 
+      opponent have a chance to solve that problem.
 
 ***
-
-
- # Special Funtion <br><br>
+ # Special Funtion <br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32159576-7090ad78-bd91-11e7-9120-3f4ed71d3b96.png)
 
-There is three item functions <br>
-* Freeze the opponent's bottom line <br>
-* Erase the cell you want to erase <br>
-* Randomly revive the cell that the opponent cleared <br>
+    There is three items functions
+    * Freeze the opponent's bottom line
+    * Erase the cell you want to erase
+    * Randomly revive the cell that the opponent cleared
