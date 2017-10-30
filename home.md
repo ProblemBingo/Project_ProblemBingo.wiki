@@ -26,8 +26,8 @@ _-Functional game?<br>_
 ***
 # **3. Technology**
 > _1) G.U.I - JAVA swing<br>_
-> _2) Chat service - socket programming for multithread<br>_
-> _3) Database - USe JDBC<br>_
+> _2) Chat service - Socket programming for multithread<br>_
+> _3) Database - Use JDBC<br>_
 > _4) BGM - JAVAX sound<br>_
 
 ***
