@@ -6,7 +6,7 @@
 
 Make a functional game
 
-component of game for fun + component of education for learning
+: component of game for fun + component of education for learning
 
 -Functional game? <br>
  Functional games that incorporate various functions 
