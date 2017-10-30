@@ -38,7 +38,7 @@
 
 ![image](https://user-images.githubusercontent.com/32676310/32159576-7090ad78-bd91-11e7-9120-3f4ed71d3b96.png)
 
-    There is three items functions
+    There are three item functions
     * Freeze the opponent's bottom line
     * Erase the cell you want to erase
     * Randomly revive the cell that the opponent cleared <br>
