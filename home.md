@@ -6,7 +6,7 @@
 
 **_<u>Make a functional game</u>_**
 
-> _: component of game for fun + component of education for learning_
+> _: component of game for **fun** + component of education for **learning**_
 
 > _-Functional game?<br>_
 >  _Functional games that incorporate various functions<br>_ 
