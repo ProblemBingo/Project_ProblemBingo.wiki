@@ -7,7 +7,8 @@
 
 
 <br>
-
+![](https://user-images.githubusercontent.com/32683894/32159092-4d92920c-bd8f-11e7-9e30-abc18b8b6420.png)
+<br>
 ![image](https://user-images.githubusercontent.com/32676310/32158441-fdc3a0b6-bd8b-11e7-9dd9-144be82e4f23.png)
 
 * When game is started <br>
