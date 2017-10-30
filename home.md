@@ -43,7 +43,10 @@
 
 ***
 # **5. Member information & role**
-![](https://user-images.githubusercontent.com/32705138/32159852-7a28034e-bd92-11e7-9b0a-7e150abc44e3.jpg)![](https://user-images.githubusercontent.com/32705138/32159848-77b4e51e-bd92-11e7-8a6f-66e787cf8c55.jpg)![](https://user-images.githubusercontent.com/32705138/32159849-78de912e-bd92-11e7-83e5-80a67eeb6b6d.jpg)![](https://user-images.githubusercontent.com/32705138/32159788-3eaf82ce-bd92-11e7-89a3-aaa3c7985c06.jpg)
+![](https://user-images.githubusercontent.com/32705138/32159852-7a28034e-bd92-11e7-9b0a-7e150abc44e3.jpg)
+![](https://user-images.githubusercontent.com/32705138/32159848-77b4e51e-bd92-11e7-8a6f-66e787cf8c55.jpg)
+![](https://user-images.githubusercontent.com/32705138/32159849-78de912e-bd92-11e7-83e5-80a67eeb6b6d.jpg)
+![](https://user-images.githubusercontent.com/32705138/32159788-3eaf82ce-bd92-11e7-89a3-aaa3c7985c06.jpg)
 > Link : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Member-information-&-role
 
 ***
