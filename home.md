@@ -39,8 +39,5 @@
 # **5. Member information & role Link**
     https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Member-information-&-role
 ***
-# **6. TIMELINE**
-![](https://user-images.githubusercontent.com/32705138/32145416-aeab28ee-bd0b-11e7-9db1-4e22b0eeae41.JPG)
-***
-# **7. OTHER**
+# **6. OTHERS**
 * PPT : [Proposal presentation.pptx](https://github.com/ProblemBingo/Project_ProblemBingo/files/1426247/proposal_6.pptx)
