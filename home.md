@@ -4,14 +4,14 @@
 ***
 # **1. Main goal**
 
-_<u>Make a functional game</u>_
+**_<u>Make a functional game</u>_**
 
-_: component of game for fun + component of education for learning_
+> _: component of game for fun + component of education for learning_
 
-_-Functional game?<br>_
- _Functional games that incorporate various functions<br>_ 
- _such as education, medical treatment, and training<br>_
- _into the main entertainment elements of the game<br>_
+> _-Functional game?<br>_
+>  _Functional games that incorporate various functions<br>_ 
+>  _such as education, medical treatment, and training<br>_
+>  _into the main entertainment elements of the game<br>_
 
 ***
 # **2. Key features**
@@ -23,6 +23,7 @@ _-Functional game?<br>_
 
     3) Remove a bingo block by solving problem.
     - information about this is in the content page.
+
     4) Have many Item function and Mission.
 ***
 
