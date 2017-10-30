@@ -16,7 +16,7 @@
 ***
 **
 # 2. Key features**
-    1) <b>Select category</b> that you want to solve.
+    1)Select category that you want to solve.
     - Kind of Category : social, entertainment, English word, history, multiplication table
 
     2) Solving problem by competition.
