@@ -4,7 +4,7 @@
 ***
 # **1. Main goal**
 
-_Make a functional game_
+_<u>Make a functional game</u>_
 
 _: component of game for fun + component of education for learning_
 
