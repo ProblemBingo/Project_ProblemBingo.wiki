@@ -6,5 +6,5 @@
 
 ***
 
-# <timeline>
+**# TIMELINE**
 ![](https://user-images.githubusercontent.com/32705138/32145416-aeab28ee-bd0b-11e7-9db1-4e22b0eeae41.JPG)
