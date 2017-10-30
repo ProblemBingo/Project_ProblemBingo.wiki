@@ -8,10 +8,10 @@ _Make a functional game_
 
 _: component of game for fun + component of education for learning_
 
-_-Functional game? <br>_
- _Functional games that incorporate various functions _
- _such as education, medical treatment, and training _
- _into the main entertainment elements of the game_
+_-Functional game?<br>_
+ _Functional games that incorporate various functions<br>_ 
+ _such as education, medical treatment, and training<br>_
+ _into the main entertainment elements of the game<br>_
 
 ***
 # **2. Key features**
