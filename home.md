@@ -34,11 +34,14 @@
     * BGM - JAVAX sound
 
 ***
-# **4. Contents Link**
+# **4. Contents**
+
 ***
-# **5. Member information & role Link**
-https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Member-information-&-role
+# **5. Member information & role**
+
+Link : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Member-information-&-role
+
 ***
 # **6. OTHERS**
-* Timeline : https://github.com/ProblemBingo/Project_ProblemBingo.wiki.git
+* Timeline : https://github.com/ProblemBingo/Project_ProblemBingo/wiki/Timeline
 * PPT : [Proposal presentation.pptx](https://github.com/ProblemBingo/Project_ProblemBingo/files/1426247/proposal_6.pptx)
