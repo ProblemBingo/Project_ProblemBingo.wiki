@@ -43,4 +43,4 @@
 ![](https://user-images.githubusercontent.com/32705138/32145416-aeab28ee-bd0b-11e7-9db1-4e22b0eeae41.JPG)
 ***
 # **7. OTHER**
-[네트워크 proposal_6.pptx](https://github.com/ProblemBingo/Project_ProblemBingo/files/1426247/proposal_6.pptx)
+* PPT : [Proposal presentation.pptx](https://github.com/ProblemBingo/Project_ProblemBingo/files/1426247/proposal_6.pptx)
