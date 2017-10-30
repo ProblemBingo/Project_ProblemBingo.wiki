@@ -3,14 +3,18 @@
 ![](https://user-images.githubusercontent.com/32705138/32145350-537dc766-bd0a-11e7-9403-c03b75923c9d.png)
 ***
 # **1. Main goal**
+
+Make a functional game
+
+component of game for fun + component of education for learning
+
+-Functional game?
+ Functional games that incorporate various functions 
+ such as education, medical treatment, and training 
+ into the main entertainment elements of the game
+
 ***
 # **2. Key features**
-
-### _1) Select category that you want to solve._
-### _2) Solving problem by competition._
-### _3) Remove a bingo block by solving problem._
-### _4) Have many Item function and Mission._
-
 ***
 # **3. Technology**
 ***
