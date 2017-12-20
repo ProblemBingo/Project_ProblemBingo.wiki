@@ -29,7 +29,7 @@
 > ## When after you solve a problem
 <br>
 
-![image](https://user-images.githubusercontent.com/32676310/32159212-de83242a-bd8f-11e7-815e-0809f9dc6754.png)
+![correct](https://user-images.githubusercontent.com/32676310/34200644-28aba57a-e5b5-11e7-8502-192e8850c7ba.png)
 
     * If you get the right answer you can delete the number
     * If you wrong answer, your turn goes to opponent then 
