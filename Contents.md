@@ -43,7 +43,8 @@
 ***
 > ## Special Funtion <br>
 
-![image](https://user-images.githubusercontent.com/32676310/32159576-7090ad78-bd91-11e7-9120-3f4ed71d3b96.png)
+![default](https://user-images.githubusercontent.com/32676310/34201068-b2ba09a4-e5b6-11e7-8eae-8f6adae6edc9.png)
+
 
     There are three item functions
     * Freeze the opponent's bottom line
