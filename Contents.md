@@ -12,7 +12,9 @@
 > ## When game is started
 <br>
 
-![image](https://user-images.githubusercontent.com/32676310/32158441-fdc3a0b6-bd8b-11e7-9dd9-144be82e4f23.png)<br>
+
+![default](https://user-images.githubusercontent.com/32676310/34200435-7089d994-e5b4-11e7-8a68-ee7e9c862e10.png)
+<br>
 
     * First, do rock-paper-scissors to decide order.
     * Choose a number you want
