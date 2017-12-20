@@ -32,8 +32,13 @@
 ![correct](https://user-images.githubusercontent.com/32676310/34200644-28aba57a-e5b5-11e7-8502-192e8850c7ba.png)
 
     * If you get the right answer you can delete the number
+    * also you receive one more chance to pick a number
+
+![default](https://user-images.githubusercontent.com/32676310/34200785-afe18096-e5b5-11e7-910d-8643f4944b86.png)
+   
     * If you wrong answer, your turn goes to opponent then 
       opponent have a chance to solve that problem.
+
 
 ***
 > ## Special Funtion <br>
