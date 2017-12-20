@@ -22,7 +22,7 @@
 > ## When choose a number
 <br>
 
-![image](https://user-images.githubusercontent.com/32705138/32160305-8edc23b8-bd94-11e7-8e96-c98b9b3cfd10.JPG)
+![default](https://user-images.githubusercontent.com/32676310/34200551-d8c9add6-e5b4-11e7-929d-2a35b26d901b.png)
 
     * Solve a problem according to category you chose
 
