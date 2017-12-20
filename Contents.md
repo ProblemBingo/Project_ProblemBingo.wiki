@@ -63,7 +63,7 @@
 
     * Item 3) Randomly revive the cell that the opponent cleared <br>
 
-![image](https://user-images.githubusercontent.com/32676310/32160263-53e88256-bd94-11e7-93a7-32c3231abd19.png)
+![default](https://user-images.githubusercontent.com/32676310/34201660-936af322-e5b8-11e7-9755-5c30bab64dd2.png)
 
     There is a mission function
     * To win game, you have to erase the cell to match the mission
