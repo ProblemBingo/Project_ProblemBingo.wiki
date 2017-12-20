@@ -49,7 +49,7 @@
     There are three item functions
     * Freeze the opponent's bottom line
     * Erase the cell randomly in your bingo
-    * Randomly revive the cell that the opponent cleared <br>
+    * Randomly revive the cell that the opponent cleared 
 
 ![default](https://user-images.githubusercontent.com/32676310/34201202-12b12eb4-e5b7-11e7-93bb-085a63696df8.gif)
 
@@ -58,6 +58,10 @@
 ![default](https://user-images.githubusercontent.com/32676310/34201296-61e4c702-e5b7-11e7-8e2a-6833692c5146.gif)
   
     * Item 2) Erase the cell randomly in your bingo
+
+![default](https://user-images.githubusercontent.com/32676310/34201455-e644aaa8-e5b7-11e7-9256-2a4cb1f5d467.gif)
+
+    * Item 3) Randomly revive the cell that the opponent cleared <br>
 
 ![image](https://user-images.githubusercontent.com/32676310/32160263-53e88256-bd94-11e7-93a7-32c3231abd19.png)
 
