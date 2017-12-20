@@ -51,6 +51,11 @@
     * Erase the cell you want to erase
     * Randomly revive the cell that the opponent cleared <br>
 
+![default](https://user-images.githubusercontent.com/32676310/34201202-12b12eb4-e5b7-11e7-93bb-085a63696df8.gif)
+
+    * item 1) Freeze the opponent's bottom line
+
+
 ![image](https://user-images.githubusercontent.com/32676310/32160263-53e88256-bd94-11e7-93a7-32c3231abd19.png)
 
     There is a mission function
