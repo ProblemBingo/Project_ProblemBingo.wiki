@@ -48,13 +48,16 @@
 
     There are three item functions
     * Freeze the opponent's bottom line
-    * Erase the cell you want to erase
+    * Erase the cell randomly in your bingo
     * Randomly revive the cell that the opponent cleared <br>
 
 ![default](https://user-images.githubusercontent.com/32676310/34201202-12b12eb4-e5b7-11e7-93bb-085a63696df8.gif)
 
-    * item 1) Freeze the opponent's bottom line
+    * Item 1) Freeze the opponent's bottom line
 
+![default](https://user-images.githubusercontent.com/32676310/34201296-61e4c702-e5b7-11e7-8e2a-6833692c5146.gif)
+  
+    * Item 2) Erase the cell randomly in your bingo
 
 ![image](https://user-images.githubusercontent.com/32676310/32160263-53e88256-bd94-11e7-93a7-32c3231abd19.png)
 
