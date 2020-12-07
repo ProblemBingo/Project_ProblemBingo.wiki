@@ -61,7 +61,7 @@
 
 ![default](https://user-images.githubusercontent.com/32676310/34201455-e644aaa8-e5b7-11e7-9256-2a4cb1f5d467.gif)
 
-    * Item 3) Randomly revive the cell that the opponent cleared <br>
+    * Item 3) Randomly revive the cell that the opponent cleared 
 
 ![default](https://user-images.githubusercontent.com/32676310/34201660-936af322-e5b8-11e7-9755-5c30bab64dd2.png)
 
